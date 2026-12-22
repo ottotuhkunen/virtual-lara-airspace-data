@@ -673,14 +673,15 @@
         "airspaces": [
             "LF R 139 A",
             "LF R 139 B",
-            "LF R 142 A",
             "LF R 145 A",
+            "LF R 145 B",
             "LF R 165 A",
             "LF R 165 B",
             "LF R 166 A1",
-            "LF R 46 A",
-            "LF R 589 A",
-            "LF R 589 B"
+            "LF R 166 A2",
+            "LF R 166 B",
+            "LF R 166 C",
+            "LF R 46 A"
         ]
     },
     "RTBA - IA02": {
